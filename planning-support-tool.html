@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IKEA Planning Support Tool · Case Study · Manjushree Suresh Babu</title>
+  <meta name="description" content="Product case study: redesigning IKEA's internal Planning Support Tool. Co-workers completed tasks in half the time; adoption up 91%." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎭</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="case.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="index.html">Manjushree<span>.</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="planning-tools-hub.html">Planning Tools Hub</a></li>
+        <li><a href="space-summary-page.html">Summary Page</a></li>
+        <li><a href="planning-support-tool.html" class="active">Support Tool</a></li>
+        <li><a href="index.html#contact" class="nav-cta">Get in touch</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="case-hero container">
+      <a class="back-link" href="index.html#projects">All projects</a>
+      <p class="eyebrow">Case study 3 of 3 · Internal tooling · B2E</p>
+      <h1>Halving the time <span style="white-space:nowrap">co-workers</span> spend validating customer designs</h1>
+      <p class="summary">IKEA co-workers use the Planning Support Tool to check and refine the room designs customers submit. It worked, but it slowed them down. I led its redesign around their real workflow, without losing any of its core features.</p>
+      <dl class="meta-grid">
+        <div><dt>Role</dt><dd>Product Manager</dd></div>
+        <div><dt>Client</dt><dd>IKEA, as a Capgemini consultant</dd></div>
+        <div><dt>Timeline</dt><dd>Jul – Aug 2022</dd></div>
+        <div><dt>Users</dt><dd>IKEA co-workers and platform managers</dd></div>
+      </dl>
+      <figure class="shot"><img src="assets/img/case/pst-hero.jpg" alt="Redesigned Planning Support Tool shown on two monitors: the dashboard and the design detail view" /></figure>
+      <ul class="impact" aria-label="Outcomes">
+        <li><strong>½</strong><span>the usual time to complete tasks, as reported by co-workers</span></li>
+        <li><strong>91%</strong><span>increase in adoption of the tool</span></li>
+        <li><strong>53%</strong><span>increase in reported co-worker productivity</span></li>
+        <li><strong>88%</strong><span>of co-workers found the new UI more engaging and useful</span></li>
+      </ul>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <p class="kicker">The problem</p>
+        <h2>A working tool that got in co-workers' way</h2>
+        <p>Every room design a customer submits for validation goes through this tool. A co-worker opens it, checks it, and works with the customer on changes. Over time the interface had fallen behind. It did the job, but navigation was unclear and conversations with customers were hard to follow.</p>
+        <div class="two-col">
+          <div class="card"><h3>Challenge</h3><p>Refresh the interface while keeping every core function, and fit it to how co-workers actually work.</p></div>
+          <div class="card"><h3>Goal</h3><p>Simplify co-workers' tasks and make them faster and more effective when helping customers.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <p class="kicker">Discovery</p>
+        <h2>Four research methods, two user perspectives</h2>
+        <div class="three-col">
+          <div class="card"><h3>Interviews</h3><p>In-depth interviews with stakeholders and co-workers to understand internal needs and expectations.</p></div>
+          <div class="card"><h3>Contextual inquiry + usability testing</h3><p>Observed co-workers using the current tool, ran usability tests and gathered feedback on what to improve.</p></div>
+          <div class="card"><h3>Heuristic evaluation</h3><p>A panel of UX designers and experienced co-workers assessed the tool against a heuristics checklist, each independently.</p></div>
+        </div>
+        <div class="two-col">
+          <div class="card">
+            <h3>Charlotta · co-worker, Malmö</h3>
+            <p>Guides customers through product choices and room layouts every day.</p>
+            <ul><li><b>Needs:</b> to make informed suggestions and solve customer queries quickly</li><li><b>Frustrations:</b> a communication gap with the customer, and a poor interface</li></ul>
+          </div>
+          <div class="card">
+            <h3>John · platform manager, Älmhult</h3>
+            <p>Responsible for IKEA's digital platforms and the team that builds them.</p>
+            <ul><li><b>Needs:</b> security and privacy, access for every co-worker, better collaboration</li><li><b>Frustrations:</b> no way to tailor the service to each customer, a hard-to-use interface, weak information exchange</li></ul>
+          </div>
+        </div>
+        <h3 class="sub-title">What research surfaced in the old tool</h3>
+        <div class="two-col">
+          <div class="card"><p><b>Dashboard</b> was functional but gave no sense of what needed attention.</p></div>
+          <div class="card"><p><b>Pagination</b> lacked clear cues, so co-workers lost their place in long lists.</p></div>
+          <div class="card"><p><b>Search and filters</b> weren't obvious, so finding a specific customer's design took too long.</p></div>
+          <div class="card"><p><b>Comments</b> were crammed into the table, which made talking to customers harder.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <p class="kicker">Decisions</p>
+        <h2>What I prioritised, and why</h2>
+        <ol class="decisions">
+          <li><div><h3>Rebuild the information architecture before touching visuals</h3><p>I ran a content audit and removed redundant and outdated content. Then I built a clear hierarchy: validation type (Kitchen, Office), then status (Submitted, In Progress, Validated, Cancelled), then the individual design.</p><span class="why"><b>Why:</b> the main pain was finding the right design, not how the tool looked.</span></div></li>
+          <li><div><h3>Status counts on the dashboard</h3><p>Every status tab shows how many designs it holds, so co-workers see their workload at a glance.</p><span class="why"><b>Why:</b> co-workers needed to know what needed action, not just a list of everything.</span></div></li>
+          <li><div><h3>Search by customer email, plus clear filters and pagination</h3><p>Search works on the identifier co-workers actually have. Filters cover request date and language. Page controls are prominent, with a lines-per-page setting.</p><span class="why"><b>Why:</b> fixes the two navigation problems the heuristic evaluation flagged.</span></div></li>
+          <li><div><h3>Move conversations out of the table into a design detail view</h3><p>Opening a design shows a 3D preview, the project details, a notes field and the full thread of earlier notes with the customer.</p><span class="why"><b>Why:</b> closes the communication gap from the co-worker persona and declutters the list.</span></div></li>
+          <li><div><h3>Keep every core function, and meet accessibility guidelines</h3><p>The redesign stayed within IKEA's brand guidelines and web accessibility guidelines. A profile menu and language switch now sit in the header.</p><span class="why"><b>Why:</b> co-workers work in many languages, and nobody should lose a function they rely on.</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <p class="kicker">Delivery</p>
+        <h2>Wireframes, then high-fidelity, refined with stakeholders</h2>
+        <p>I took the dashboard from wireframes on the new information architecture to high-fidelity mockups in IKEA's brand, and prioritised each round of changes using co-worker feedback and stakeholder input.</p>
+        <figure class="shot narrow"><img src="assets/img/case/pst-dashboard.jpg" alt="Redesigned dashboard with Kitchen and Office validation tabs, status counts, search by customer email, filters and a results table" loading="lazy" /><figcaption>Dashboard: status counts per validation type, search by customer email, and a clean results table with an Open action on each row.</figcaption></figure>
+        <figure class="shot narrow"><img src="assets/img/case/pst-detail.jpg" alt="Design detail view with 3D kitchen preview, project fields, a notes box and a thread of earlier co-worker and customer notes" loading="lazy" /><figcaption>Design detail view: the 3D preview, project details and the full customer conversation in one place.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <p class="kicker">Impact</p>
+        <h2>Faster validation, and a tool people chose to use</h2>
+        <ul class="impact">
+          <li><strong>½</strong><span>co-workers completed tasks in half the usual time</span></li>
+          <li><strong>91%</strong><span>increase in adoption: co-workers used the tool more regularly</span></li>
+          <li><strong>92%</strong><span>task success rate for room design validation</span></li>
+          <li><strong>53%</strong><span>increase in reported productivity</span></li>
+          <li><strong>88%</strong><span>found the UI more engaging and useful</span></li>
+        </ul>
+        <h3 class="sub-title">What I took from it</h3>
+        <p>This was my first end-to-end product redesign. It taught me that stakeholder input and real co-worker workflows should set priorities, ahead of visual polish. It also showed me how to turn feedback into a sequence of focused, testable changes.</p>
+        <a class="next-case" href="planning-tools-hub.html"><span><small>Next case study</small><strong>Planning Tools Hub: one front door for every IKEA planner</strong></span><span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="muted small">© <span id="year"></span> Manjushree Suresh Babu · <a href="index.html">Home</a> · <a href="index.html#contact">Contact</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
